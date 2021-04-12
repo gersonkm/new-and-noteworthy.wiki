@@ -1,4 +1,4 @@
-# Novidades no Siderp 1.27
+
 
 ## Módulo Técnica
 
