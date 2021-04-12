@@ -1,5 +1,3 @@
-
-
 ## Módulo Técnica
 
 ### Compressão automática de imagens JPEG na alteração de fotos da técnica
