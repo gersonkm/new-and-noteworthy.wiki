@@ -5,3 +5,10 @@
 A tela agora exibe uma barra na parte de baixo que indica a _porcentagem do armazenamento em uso_ e _a quantidade de espaço restante em KB_.
 
 ![image](https://user-images.githubusercontent.com/767375/114484453-a3eb0480-9be0-11eb-9fa8-199436e4ba72.png)
+
+E, dependendo do percentual, poderá mudar a cor.
+
+![image](https://user-images.githubusercontent.com/767375/114484985-85393d80-9be1-11eb-86ef-3282df52f5e0.png)
+![image](https://user-images.githubusercontent.com/767375/114485010-92562c80-9be1-11eb-8cec-68076295cebd.png)
+
+A capacidade de armazenamento é de 3,75MB por técnica, o que significa que poderá associar cerca de 18 imagens de 200KB.
